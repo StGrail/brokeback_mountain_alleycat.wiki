@@ -1,5 +1,5 @@
 * SECRET_KEY - CSRF токен джанги;
-* BOT_TOKEN - нужно создать бота через [BotFather](https://t.me/BotFather) в телеграм. И от него получить токен бота;
+* BOT_TOKEN - нужно создать бота через [BotFather](https://t.me/BotFather) в телеграм. После создания - получаем токен бота;
 * API_URL - урл или ip, где расположен Django;
 * Авторизация в апи сделана через пользователя в Django:
 > API_AUTH_USER,
